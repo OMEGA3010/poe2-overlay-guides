@@ -1,7 +1,10 @@
-# PoE2 Overlay – guide data
+# PoE2 Overlay – online data
 
-`guides.json` holds the farming, leveling and crafting guides shown by the PoE2 Overlay app.
-The app reads this file so that guides can change without a new app version.
+Files the PoE2 Overlay app reads so that they can change without a new app version:
+
+- `guides.json` – farming, leveling and crafting guides
+- `campaign.json` – permanent rewards of the campaign
+- `patch.json` – price categories and class icons added by a game patch
 
 The texts are short summaries in our own words. Each entry names and links its source; the full
 guides belong to their authors.
