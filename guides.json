@@ -1,0 +1,1594 @@
+{
+  "updated": "2026-11-30",
+  "league": "Forbidden Rites (0.5.5)",
+  "note": "Die Liga endet mit dem 1.0-Release am 11.12.2026 – danach ändern sich Mechaniken und Preise. Gewinnangaben sind Schätzungen der jeweiligen Quelle, nicht von uns geprüft.",
+  "mechanics": [
+    {
+      "id": "ritual",
+      "name": "Ritual",
+      "icon": "https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentritual.webp",
+      "match": [
+        "Ritual"
+      ],
+      "tablets": [
+        {
+          "type": "Ritual Tablet"
+        },
+        {
+          "type": "Ritual Tablet",
+          "name": "Freedom of Faith"
+        }
+      ],
+      "desc": "Altäre sammeln Tribute, den du gegen Belohnungen (vor allem Omen) tauschst."
+    },
+    {
+      "id": "expedition",
+      "name": "Expedition",
+      "icon": "https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentexpedition.webp",
+      "match": [
+        "Expedition"
+      ],
+      "tablets": [
+        {
+          "type": "Expedition Tablet"
+        },
+        {
+          "type": "Expedition Tablet",
+          "name": "Forgotten By Time"
+        }
+      ],
+      "desc": "Sprengladungen legen, Relikte auswählen, Logbücher und Runen sammeln."
+    },
+    {
+      "id": "delirium",
+      "name": "Delirium",
+      "icon": "https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentdelirium.webp",
+      "match": [
+        "Delirium"
+      ],
+      "tablets": [
+        {
+          "type": "Delirium Tablet"
+        },
+        {
+          "type": "Delirium Tablet",
+          "name": "Clear Skies"
+        }
+      ],
+      "desc": "Der Spiegel öffnet Nebel: stärkere Gegner, Splitter und Emotionen."
+    },
+    {
+      "id": "breach",
+      "name": "Breach",
+      "icon": "https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentbreach.webp",
+      "match": [
+        "Breach"
+      ],
+      "tablets": [
+        {
+          "type": "Breach Tablet"
+        },
+        {
+          "type": "Breach Tablet",
+          "name": "Wraeclast Besieged"
+        }
+      ],
+      "desc": "Risse mit vielen Gegnern: Splitter, Katalysatoren, Hiveblood."
+    },
+    {
+      "id": "abyss",
+      "name": "Abyss",
+      "icon": "https://cdn.poe2db.tw/image/art/textures/interface/2d/2dart/uiimages/ingame/worldmap/mapbuttonabysshub.webp",
+      "match": [
+        "Abyss"
+      ],
+      "tablets": [
+        {
+          "type": "Abyss Tablet"
+        },
+        {
+          "type": "Abyss Tablet",
+          "name": "Unforeseen Consequences"
+        }
+      ],
+      "desc": "Spalten verfolgen: Knochen, Omen und Abyss-Truhen."
+    },
+    {
+      "id": "temple",
+      "name": "Vaal-Tempel",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/PrecursorTablets/PrecursorTabletIncursion.webp",
+      "match": [
+        "Temple"
+      ],
+      "tablets": [
+        {
+          "type": "Temple Tablet"
+        }
+      ],
+      "desc": "Tempel aus Räumen bauen, Architect und Atziri töten."
+    },
+    {
+      "id": "essence",
+      "name": "Essenzen",
+      "icon": "https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/maplegend/monolith.webp",
+      "match": [
+        "Essence"
+      ],
+      "tablets": [
+        {
+          "type": "Overseer Tablet"
+        }
+      ],
+      "desc": "Eingesperrte Gegner befreien: Essenzen fürs Crafting."
+    },
+    {
+      "id": "boss",
+      "name": "Bosse",
+      "icon": "https://cdn.poe2db.tw/image/art/2dart/uiimages/ingame/atlasscreen/atlasiconcontent/atlasiconcontentmapboss.webp",
+      "match": [
+        "Boss"
+      ],
+      "tablets": [
+        {
+          "type": "Overseer Tablet"
+        },
+        {
+          "type": "Overseer Tablet",
+          "name": "Cruel Hegemony"
+        },
+        {
+          "type": "Overseer Tablet",
+          "name": "Season of the Hunt"
+        }
+      ],
+      "desc": "Map-Bosse verstärken und Pinnacle-Bosse farmen."
+    },
+    {
+      "id": "sekhemas",
+      "name": "Trial of the Sekhemas",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/WorldMap/MapButtonSanctum.webp",
+      "match": [
+        "Sekhemas"
+      ],
+      "tablets": [],
+      "desc": "Sanctum-Prüfung mit Honour: Relikte und Juwelen."
+    },
+    {
+      "id": "chaos",
+      "name": "Trial of Chaos",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/InGame/WorldMap/MapButtonUltimatum.webp",
+      "match": [
+        "Trial"
+      ],
+      "tablets": [],
+      "desc": "Ultimatum-Räume mit wachsendem Risiko."
+    }
+  ],
+  "generalTablets": [
+    {
+      "type": "Irradiated Tablet"
+    },
+    {
+      "type": "Irradiated Tablet",
+      "name": "Mastered Domain"
+    },
+    {
+      "type": "Irradiated Tablet",
+      "name": "The Grand Project"
+    },
+    {
+      "type": "Irradiated Tablet",
+      "name": "Visions of Paradise"
+    }
+  ],
+  "farming": [
+    {
+      "name": "T16 Rite of the Nameless – Omen-Farm",
+      "mechanic": "Ritual",
+      "budget": "Starter",
+      "cost": "ca. 1 Div pro Map",
+      "profit": "ca. 107–118 Div/h",
+      "difficulty": 3,
+      "setup": ["T16-Waystone mit 6 Mods", "2 seltene Ritual-Tablets (65 %+ Omen-Chance, günstigere Favour-Rerolls)", "1× Freedom of Faith (Unique-Tablet)", "Atlas-Meister Jado (alternativ Doryani)"],
+      "loop": ["T16 Rite of the Nameless betreten", "Bis zum Ritual-Tribut-Menü clearen", "Favour für Rerolls ausgeben, bis lila Omens angeboten werden", "Omens kaufen und behalten", "Omens im Trade verkaufen"],
+      "sell": ["Omen of Whittling", "Omen of Sinistral/Dextral Annulment", "Omen of Sinistral/Dextral Erasure"],
+      "tip": "Laut Quelle lohnt T16 deutlich mehr als T15 (ca. 95 vs. 58 Div/h über 42 Maps).",
+      "sources": [["Farm of Exile – Artikel", "https://farmofexile.com/poe2/article/t16-rite-of-the-nameless-omen-farm"], ["Farm of Exile – Übersicht", "https://farmofexile.com/poe2/news/what-to-farm-in-path-of-exile-2"]]
+    },
+    {
+      "name": "Ritual-Omens in Rite-of-the-Nameless-Stadtketten",
+      "mechanic": "Ritual",
+      "budget": "Starter",
+      "cost": "ca. 0,8 Div pro Map",
+      "profit": "ca. 103 Div/h",
+      "difficulty": 4,
+      "setup": ["Wie die T16-Omen-Farm, aber über verkettete Stadt-Maps", "Höchste Komplexität aller Strategien"],
+      "loop": ["Stadt-Maps mit Rite of the Nameless verketten", "In jedem Ritual auf Omens rerollen", "Omens sammeln und verkaufen"],
+      "sell": ["Omens (Whittling, Annulment, Erasure)"],
+      "tip": "Nur für erfahrene Spieler – lohnt erst, wenn man die normale Omen-Farm sicher beherrscht.",
+      "sources": [["Farm of Exile – Artikel", "https://farmofexile.com/poe2/article/ritual-omen-farming-in-rite-of-the-nameless-city-chains"]]
+    },
+    {
+      "name": "Grand Expedition Remnant Rush",
+      "mechanic": "Expedition",
+      "budget": "Mittel",
+      "cost": "ca. 1–1,8 Div pro Run (Quellen uneinig)",
+      "profit": "ca. 56–65 Div/h",
+      "difficulty": 5,
+      "setup": ["Schneller Charakter", "Atlas: Forest-Knoten und Lineage-Supports-Knoten", "Meister Jado", "Logbücher, bevorzugt Olroth- und Uhtred-Sagas"],
+      "loop": ["Logbuch öffnen (zuerst Olroth und Uhtred)", "Jeden Rune-Remnant kurz prüfen", "Nur Remnants spielen, die mehr als ca. ein Orb of Annulment wert sind – sonst nur eine Ladung setzen", "Boss töten, weiter"],
+      "sell": ["Olroth's Resolve", "Uhtred's Omen", "Astrid's Creativity", "Perfect Chaos Orb", "Celestial Alloy", "Timeless Jewels"],
+      "tip": "Mehrere Guides nennen Expedition die stärkste Liga-Farm – braucht aber Tempo und Erfahrung.",
+      "sources": [["Farm of Exile – Artikel", "https://farmofexile.com/poe2/article/grand-expedition-remnant-rush"], ["AOEAH – Atlas-Guide", "https://www.aoeah.com/news/4781--poe-2-055-best-atlas-tree--map-farming-strats-forbidden-rites"]]
+    },
+    {
+      "name": "Delirium Boss Rush",
+      "mechanic": "Delirium",
+      "budget": "Starter",
+      "cost": "ca. 1 Chaos pro Map",
+      "profit": "ca. 50 Div/h",
+      "difficulty": 4,
+      "setup": ["Delirium-Tablet", "Gelegentlich Visions of Paradise / Mastered Domain (ca. jede 20. Map)"],
+      "loop": ["Delirium-Spiegel am Map-Start öffnen", "Direkt zum Boss rennen", "Delirium schließen, nächste Map"],
+      "sell": ["Simulacrum-Splitter", "Drops"],
+      "tip": "Pro Map grob ein Drittel Div in Splittern (Angabe der Quellen).",
+      "sources": [["Farm of Exile – Übersicht", "https://farmofexile.com/poe2/news/what-to-farm-in-path-of-exile-2"], ["MMOSO – Guide", "https://www.mmoso.com/news/path-of-exile-2-currency-farming-guide"]]
+    },
+    {
+      "name": "Fracturing Orbs mit Sacred Bloom",
+      "mechanic": "Ritual / Viridian Wildwood",
+      "budget": "Mittel",
+      "cost": "ca. 0,1–2,5 Div pro Map",
+      "profit": "ca. 42 Div/h",
+      "difficulty": 3,
+      "setup": ["Ritual-Tablets", "Sacred Blooms (fügen einer Map ein Viridian-Wildwood-Gebiet hinzu)"],
+      "loop": ["Sacred Blooms nur in Maps mit starken Tablets/Mods einsetzen", "Wildwood-Gebiet clearen", "Fracturing Orbs und Wisps einsammeln"],
+      "sell": ["Fracturing Orbs"],
+      "tip": "Blooms aufsparen, bis eine wirklich starke Map bereitsteht.",
+      "sources": [["Farm of Exile – Artikel", "https://farmofexile.com/poe2/article/fracturing-orb-farming-with-sacred-bloom"]]
+    },
+    {
+      "name": "Abyssal Trove Cranium Farming",
+      "mechanic": "Abyss",
+      "budget": "Mittel",
+      "cost": "ca. 14 Chaos bis 1,1 Div pro Run",
+      "profit": "ca. 37 Div/h",
+      "difficulty": 3,
+      "setup": ["Pro Run ein Unforeseen Consequences", "Anteil eines Abyss-Tablets"],
+      "loop": ["Map mit Abyss-Tablet und Unforeseen Consequences starten", "Abyssal Troves öffnen", "Craniums und Drops verkaufen"],
+      "sell": ["Craniums", "Abyss-Drops"],
+      "tip": "",
+      "sources": [["Farm of Exile – Artikel", "https://farmofexile.com/poe2/article/abyssal-trove-cranium-farming"]]
+    },
+    {
+      "name": "Budget Breach-Katalysatoren",
+      "mechanic": "Breach",
+      "budget": "Starter",
+      "cost": "ca. 1–2 Chaos pro Map",
+      "profit": "ca. 27–31 Div/h",
+      "difficulty": 2,
+      "setup": ["3 Breach-Tablets (2× Womb-Gift-Menge, 1× Hive-Blood-Menge, mit Monster-Effektivität)", "Beliebiger T15-Waystone", "Atlas: Meister Doryani, Volatile Connection, Lavish Wounds, Effektivität seltener Breach-Monster"],
+      "loop": ["Breaches öffnen, alles töten", "Hive Blood und Womb Gifts einsammeln", "Lavish Womb Gifts zum Genesis Tree bringen", "Zu den Katalysator-Knoten pfaden (Skittering und Adaptive blockieren)", "Katalysatoren und Fracturing Orbs verkaufen"],
+      "sell": ["Katalysatoren (Reaver, Sibilant, Necrotic, Tul's …)", "Fracturing Orbs"],
+      "tip": "Ideal für den Liga-Start: billig und einfach. Genesis-Tree-Breach ist laut Quellen in den ersten Tagen am besten.",
+      "sources": [["Farm of Exile – Artikel", "https://farmofexile.com/poe2/article/budget-breach-catalyst-farming"]]
+    },
+    {
+      "name": "Budget Delirium-Splitter",
+      "mechanic": "Delirium",
+      "budget": "Starter",
+      "cost": "ca. 9 Chaos pro Map",
+      "profit": "ca. 31 Div/h",
+      "difficulty": 2,
+      "setup": ["Normale Map mit Delirium-Tablet"],
+      "loop": ["Map mit Delirium-Tablet laufen", "Splitter aufsammeln", "Splitter gesammelt verkaufen"],
+      "sell": ["Simulacrum-Splitter"],
+      "tip": "Sehr einsteigerfreundlich.",
+      "sources": [["Farm of Exile – Artikel", "https://farmofexile.com/poe2/article/budget-delirium-splinters-farm"]]
+    },
+    {
+      "name": "Omen of Light – Abyss-Farm",
+      "mechanic": "Abyss",
+      "budget": "Starter",
+      "cost": "unter 1 Chaos pro Map",
+      "profit": "ca. 20–30 Div/h",
+      "difficulty": 2,
+      "setup": ["T15 Rare-Maps (Alchemy + 2 Exalts)", "3 Abyss-Tablets (oder 2 Abyss + 1 Delirium)", "Atlas: Overlord's Influence/Domain, Nemesis Rising, Abyss-Pit-Knoten", "Meister Jado oder Hilda"],
+      "loop": ["T15-Abyss-Maps laufen (ca. 10 Maps/h)", "Bekommt ein Rare den Amanamu-Void-Mod: Monster aus der Wolke herauslaufen lassen", "Außerhalb der Wolke töten (du UND das Monster draußen)", "Omens of Light / Abyssal Echoes einsammeln", "Verkaufen"],
+      "sell": ["Omen of Light", "Omen of Abyssal Echoes", "Heart of the Well"],
+      "tip": "Wichtig: In der Wolke getötet gibt es nur Omen of Leech – dann war es falsch.",
+      "sources": [["Farm of Exile – Artikel", "https://farmofexile.com/poe2/article/omen-of-light-abyss-farming"], ["MMOSO – Guide", "https://www.mmoso.com/news/path-of-exile-2-currency-farming-guide"]]
+    },
+    {
+      "name": "Genesis Breach – Hiveblood",
+      "mechanic": "Breach",
+      "budget": "Mittel",
+      "cost": "Tablets + Stadt-Maps",
+      "profit": "ca. 20–26 Div/h (Angabe der Quelle)",
+      "difficulty": 3,
+      "setup": ["Breach-Questreihe abgeschlossen", "Atlas: Biome-Overlap-Knoten für 4 Tablets auf Stadt-Maps", "Tablets mit Hiveblood-Menge"],
+      "loop": ["Stadt-Maps mit 4 Breach-Tablets laufen", "Hiveblood sammeln", "Im Genesis Tree gezielt Belohnungen wählen", "Katalysatoren und Items verkaufen"],
+      "sell": ["Katalysatoren", "Absent Amulets", "Minion-Gürtel", "Schadens-Ringe"],
+      "tip": "Sehr stabiles Einkommen.",
+      "sources": [["MMOSO – Guide", "https://www.mmoso.com/news/path-of-exile-2-currency-farming-guide"]]
+    },
+    {
+      "name": "Trial of Chaos (30 Räume)",
+      "mechanic": "Trial",
+      "budget": "Mittel",
+      "cost": "Trial-Tablets",
+      "profit": "ca. 2–6 Div pro 30er-Run (Angabe der Quelle)",
+      "difficulty": 3,
+      "setup": ["Trial-Tablets auf dem Atlas", "Build, der die Wager-Mods aushält"],
+      "loop": ["Wager-Modifikatoren wählen", "Bis Raum 30 vorarbeiten (Verlassen und Zurückkehren möglich)", "Soul Cores bei Anga gegen Divines tauschen", "Adorned-Drops verkaufen"],
+      "sell": ["Soul Cores → Divines", "The Adorned"],
+      "tip": "Gut planbar, aber nicht pro Stunde vergleichbar.",
+      "sources": [["AOEAH – Atlas-Guide", "https://www.aoeah.com/news/4781--poe-2-055-best-atlas-tree--map-farming-strats-forbidden-rites"]]
+    },
+    {
+      "name": "The Arbiter of Ash (Boss)",
+      "mechanic": "Boss",
+      "budget": "Teuer",
+      "cost": "ca. 10 Div pro Versuch",
+      "profit": "ca. 76 Div/h",
+      "difficulty": 5,
+      "setup": ["3 Fragmente", "Starker Bossing-Build"],
+      "loop": ["Fragmente einsetzen", "Arbiter of Ash töten", "Drops verkaufen"],
+      "sell": ["Boss-Uniques", "Drops"],
+      "tip": "Laut Quelle zuletzt fallende Erträge – vor dem Einstieg aktuelle Preise prüfen.",
+      "sources": [["Farm of Exile – Artikel", "https://farmofexile.com/poe2/article/the-arbiter-of-ash"]]
+    },
+    {
+      "name": "Essences on the side (atlas progression)",
+      "mechanic": "Essence",
+      "budget": "Starter",
+      "cost": "cheap tablets",
+      "profit": "not stated",
+      "difficulty": 1,
+      "setup": [
+        "Atlas: Essence Dowsing – choose the essence you want to craft with",
+        "Atlas: set The Chosen Path and Overlord's Domain to essences at first",
+        "Along the way take rarity, pack size, magic and rare monster nodes and the tablet nodes",
+        "Optional (aoeah): an Overseer Tablet per map, where only \"additional essence\" counts",
+        "Atlas points cannot be refunded – do not make maps harder than your build can take"
+      ],
+      "loop": [
+        "Run your maps as usual – the essence nodes add little time per map",
+        "Free the essence monsters trapped in crystals and kill them",
+        "Optional: use a Vaal Orb on one first – the essence can be upgraded, rerolled or gain a second one, or nothing happens",
+        "It pays off on a cheap Perfect Essence: it can become a corrupted one (Horror and Hysteria are the expensive ones)"
+      ],
+      "sell": [
+        "Essences",
+        "Corrupted essences (Horror, Hysteria)",
+        "Spare tablets"
+      ],
+      "tip": "Meant as passive income while you finish the atlas story. The Mobalytics guides give no profit figures here; check prices first.",
+      "sources": [
+        [
+          "Mobalytics · Allie (0.5)",
+          "https://mobalytics.gg/poe-2/profile/allie/atlas-trees/0-5-allie-s-leaguestart-atlas-tree-progression-guide"
+        ],
+        [
+          "Mobalytics · Scorpius (0.5.5)",
+          "https://mobalytics.gg/poe-2/atlas-trees/all-mechanics-farming-strategy"
+        ],
+        [
+          "Mobalytics · essence guide",
+          "https://mobalytics.gg/poe-2/guides/paintmasters-essence-farm"
+        ],
+        [
+          "aoeah (0.5)",
+          "https://www.aoeah.com/news/4627--poe-2-05-best-essence-farming-strategy-atlas-tablet-master-skills-and-more"
+        ]
+      ]
+    },
+    {
+      "name": "Vaal Temple: Architect → Atziri",
+      "mechanic": "Temple",
+      "budget": "Mittel",
+      "cost": "3 Temple Tablets",
+      "profit": "not stated",
+      "difficulty": 4,
+      "setup": [
+        "Atlas master Jado: Partial Translations and Untold Histories",
+        "Atlas: Forest Mastery (more Lineage Supports) and Industrial Improvements (an extra Temple Tablet)",
+        "3 Temple Tablets – no modifier is required; extra crystal chance from Vaal Beacons helps",
+        "City maps allow a 4th tablet",
+        "A build that can kill pinnacle bosses; 100–150 % item rarity on the gear"
+      ],
+      "loop": [
+        "Run six Tier 15 waystones for a temple and use every Vaal Beacon for its Energised Crystals",
+        "Build a straight central path of Path tiles only to the far side; reward rooms go into columns 1 and 9",
+        "Rooms beside the path take the destabilisation, extra rooms at its end protect it",
+        "Do not fight the Architect early; kill it in an area of level 75 or higher, or there is no Royal Access Chamber",
+        "Then reach Atziri – this takes at least two temple runs"
+      ],
+      "sell": [
+        "Atziri uniques",
+        "Vaal currency (Vaal Cultivation Orb, Architect's Orb, Core Destabiliser …)",
+        "Lineage Supports (Atziri's Communion is the jackpot)"
+      ],
+      "tip": "Closing the temple destabilises about 10 % of the rooms, killing the Architect or Atziri about 30 %. Medallions help: Juatalotli prevents one destabilisation, Quipolatl raises a room from tier 2 to 3. No profit figures in the source.",
+      "sources": [
+        [
+          "Maxroll (0.5.5, 14 Sep 2026)",
+          "https://maxroll.gg/poe2/currency/vaal-temple-atziri-farming"
+        ]
+      ]
+    },
+    {
+      "name": "Sekhemas: floor chests and relics",
+      "mechanic": "Sekhemas",
+      "budget": "Mittel",
+      "cost": "magic relics",
+      "profit": "not stated",
+      "difficulty": 4,
+      "setup": [
+        "Fill the Relic Altar (only magic relics can be crafted)",
+        "Relic modifiers to look for: movement speed, Honour resistance (75 % in total), dodge roll distance, relic quantity",
+        "Also useful: more keys, cheaper merchant, more rooms revealed",
+        "Floors by Djinn Barya area level: 45+ two, 60+ three, 75+ four"
+      ],
+      "loop": [
+        "Pick rooms that avoid bad afflictions (e.g. Myriad Aspersions, Blunt Sword, Deceptive Mirror); avoid the Gauntlet",
+        "Collect keys – they are usually the best room reward",
+        "Merchant: Silver Tongue (50 % cheaper) first, then boons such as Hare Foot or Black Pearl",
+        "Open the chests at the end of the floor, best first: Spectrum, Time-Lost, Royal, Arcanist's, Relic",
+        "Trade left-over Sacred Water for keys at the Keth Forge"
+      ],
+      "sell": [
+        "Jewels (the bulk of the profit)",
+        "Good magic relics",
+        "The Desperate Alliance / Against the Darkness"
+      ],
+      "tip": "The source is for patch 0.5.4 and gives no profit figures.",
+      "sources": [
+        [
+          "Maxroll (0.5.4, 17 May 2026)",
+          "https://maxroll.gg/poe2/resources/trial-of-the-sekhemas"
+        ]
+      ]
+    }
+  ],
+  "farmingAvoid": ["The Bodach – laut Farm of Exile aktuell im Minus", "The Raven Trickster – nur ca. 1 Div/h"],
+  "leveling": [
+    {
+      "class": "Warrior",
+      "guides": [
+        {
+          "title": "Boneshatter Titan",
+          "skill": "Boneshatter",
+          "asc": "Titan",
+          "url": "https://maxroll.gg/poe2/build-guides/boneshatter-titan-leveling-guide",
+          "site": "Maxroll",
+          "updated": "04.09.2026"
+        },
+        {
+          "title": "Shield Wall Warbringer",
+          "skill": "Shield Wall",
+          "asc": "Warbringer",
+          "url": "https://maxroll.gg/poe2/build-guides/shield-wall-warbringer-build-guide",
+          "site": "Maxroll",
+          "updated": "07.09.2026",
+          "endgame": true
+        },
+        {
+          "title": "Shield Wall Smith Leaguestarter",
+          "skill": "Shield Wall",
+          "asc": "Smith of Kitava",
+          "url": "https://mobalytics.gg/poe-2/builds/warrior-league-start-lundburgerr",
+          "site": "Mobalytics · lundburgerr",
+          "updated": "03.11.2026"
+        },
+        {
+          "title": "Easy Warrior Leveling",
+          "skill": null,
+          "asc": "Smith of Kitava",
+          "url": "https://mobalytics.gg/poe-2/builds/warrior-leveling-build-spudtheking",
+          "site": "Mobalytics · Spud the King",
+          "updated": "29.05.2026",
+          "note": "Laut Autor mit jeder Ascendancy spielbar."
+        },
+        {
+          "title": "Ironbound Bowbringer",
+          "skill": "Bogen (Lightning Arrow → Ice Shot)",
+          "asc": "Warbringer",
+          "url": "https://mobalytics.gg/poe-2/builds/ironbound-bowbringer-leveling-and-end-game",
+          "site": "Mobalytics · KallTorak",
+          "updated": "08.06.2026",
+          "cross": true,
+          "note": "Off-Meta: Bogen auf dem Warrior, braucht das Unique Ironbound."
+        },
+        {
+          "title": "Any Class Twink Leveling",
+          "skill": "Twister oder Lightning Arrow",
+          "asc": "",
+          "url": "https://mobalytics.gg/poe-2/profile/nicktew/builds/gemling-twink-leveling",
+          "site": "Mobalytics · NickTew",
+          "updated": "13.07.2026",
+          "cross": true,
+          "note": "Für Zweit-Charaktere: Ausrüstung kostete laut Autor ca. 8 Div (vor allem das Juwel für den Ranger-Start)."
+        }
+      ]
+    },
+    {
+      "class": "Monk",
+      "guides": [
+        {
+          "title": "Storm Wave Monk",
+          "skill": "Storm Wave",
+          "asc": "",
+          "url": "https://maxroll.gg/poe2/build-guides/storm-wave-monk-leveling-build-guide",
+          "site": "Maxroll",
+          "updated": "04.09.2026"
+        },
+        {
+          "title": "Glacial Cascade Monk",
+          "skill": "Glacial Cascade",
+          "asc": "",
+          "url": "https://maxroll.gg/poe2/build-guides/glacial-cascade-monk-leveling-build-guide",
+          "site": "Maxroll",
+          "updated": "04.09.2026"
+        },
+        {
+          "title": "Ice Strike Invoker",
+          "skill": "Ice Strike / Tempest Flurry",
+          "asc": "Invoker",
+          "url": "https://maxroll.gg/poe2/build-guides/tempest-flurry-invoker-leveling-guide",
+          "site": "Maxroll",
+          "updated": "04.09.2026"
+        },
+        {
+          "title": "Falling Thunder Martial Artist",
+          "skill": "Falling Thunder",
+          "asc": "Martial Artist",
+          "url": "https://maxroll.gg/poe2/build-guides/falling-thunder-martial-artist-build-guide",
+          "site": "Maxroll",
+          "updated": "25.11.2026",
+          "endgame": true
+        },
+        {
+          "title": "Glacial Cascade Monk (Speed Leveling)",
+          "skill": "Glacial Cascade",
+          "asc": "",
+          "url": "https://mobalytics.gg/poe-2/builds/hollow-palm-levelling",
+          "site": "Mobalytics · GuyThatDies",
+          "updated": "11.09.2026"
+        },
+        {
+          "title": "Twister Monk (Speed Leveling)",
+          "skill": "Twister (Speer)",
+          "asc": "",
+          "url": "https://mobalytics.gg/poe-2/profile/guythatdies/builds/0-5-twister-monk-levelling",
+          "site": "Mobalytics · GuyThatDies",
+          "updated": "24.10.2026",
+          "cross": true,
+          "note": "Speer-Skills auf dem Monk: Speer und Gems vorher mit einer Huntress holen."
+        }
+      ]
+    },
+    {
+      "class": "Sorceress",
+      "guides": [
+        {
+          "title": "Ice Nova / Cold Snap Stormweaver",
+          "skill": "Frostbolt, Ice Nova, Cold Snap",
+          "asc": "Stormweaver",
+          "url": "https://maxroll.gg/poe2/build-guides/cold-snap-frostbolt-stormweaver-leveling-guide",
+          "site": "Maxroll",
+          "updated": "03.09.2026",
+          "endgame": true
+        },
+        {
+          "title": "Arc Stormweaver",
+          "skill": "Arc",
+          "asc": "Stormweaver",
+          "url": "https://maxroll.gg/poe2/build-guides/arc-stormweaver-build-guide",
+          "site": "Maxroll",
+          "updated": "04.09.2026",
+          "endgame": true
+        },
+        {
+          "title": "Easy Sorceress Leveling",
+          "skill": null,
+          "asc": "Stormweaver",
+          "url": "https://mobalytics.gg/poe-2/builds/sorceress-leveling-0-5-league-starter",
+          "site": "Mobalytics · Spud the King",
+          "updated": "29.05.2026"
+        },
+        {
+          "title": "Varashta Levelling",
+          "skill": null,
+          "asc": "Disciple of Varashta",
+          "url": "https://mobalytics.gg/poe-2/builds/varashta-levelling",
+          "site": "Mobalytics · GuyThatDies",
+          "updated": "28.11.2026"
+        },
+        {
+          "title": "Sand & Fire Djinn – Kampagne und Endgame",
+          "skill": "Djinn (Minions)",
+          "asc": "Disciple of Varashta",
+          "url": "https://mobalytics.gg/poe-2/builds/minion2win-varashta-campaign-build-guide",
+          "site": "Mobalytics · BlazeworksTV",
+          "updated": "30.10.2026"
+        },
+        {
+          "title": "Any Class Twink Leveling",
+          "skill": "Twister oder Lightning Arrow",
+          "asc": "",
+          "url": "https://mobalytics.gg/poe-2/profile/nicktew/builds/gemling-twink-leveling",
+          "site": "Mobalytics · NickTew",
+          "updated": "13.07.2026",
+          "cross": true,
+          "note": "Für Zweit-Charaktere: Ausrüstung kostete laut Autor ca. 8 Div (vor allem das Juwel für den Ranger-Start)."
+        }
+      ]
+    },
+    {
+      "class": "Witch",
+      "guides": [
+        {
+          "title": "Essence Drain Lich",
+          "skill": "Essence Drain",
+          "asc": "Lich",
+          "url": "https://maxroll.gg/poe2/build-guides/essence-drain-lich-leveling-build-guide",
+          "site": "Maxroll",
+          "updated": "04.09.2026"
+        },
+        {
+          "title": "Skeletal Sniper Infernalist",
+          "skill": "Skeletal Sniper",
+          "asc": "Infernalist",
+          "url": "https://maxroll.gg/poe2/build-guides/skeletal-sniper-infernalist-build-guide",
+          "site": "Maxroll",
+          "updated": "03.09.2026",
+          "endgame": true
+        },
+        {
+          "title": "Boss Melting Witch Leveling",
+          "skill": null,
+          "asc": "Infernalist",
+          "url": "https://mobalytics.gg/poe-2/builds/witch-leveling-build-spudtheking",
+          "site": "Mobalytics · Spud the King",
+          "updated": "29.05.2026",
+          "note": "Später auf Blood Mage oder Lich umstellbar."
+        },
+        {
+          "title": "Plants Abyssal Lich (Level 1 bis Endgame)",
+          "skill": "Pflanzen-Skills",
+          "asc": "Abyssal Lich",
+          "url": "https://mobalytics.gg/poe-2/builds/plants-lich-deadrabb1t",
+          "site": "Mobalytics · DEADRABB1T",
+          "updated": "19.11.2026"
+        },
+        {
+          "title": "Essence Drain / Contagion Lich",
+          "skill": "Essence Drain",
+          "asc": "Lich",
+          "url": "https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit",
+          "site": "Mobalytics · DEADRABB1T",
+          "updated": "19.11.2026"
+        },
+        {
+          "title": "Any Class Twink Leveling",
+          "skill": "Twister oder Lightning Arrow",
+          "asc": "",
+          "url": "https://mobalytics.gg/poe-2/profile/nicktew/builds/gemling-twink-leveling",
+          "site": "Mobalytics · NickTew",
+          "updated": "13.07.2026",
+          "cross": true,
+          "note": "Für Zweit-Charaktere: Ausrüstung kostete laut Autor ca. 8 Div (vor allem das Juwel für den Ranger-Start)."
+        }
+      ]
+    },
+    {
+      "class": "Ranger",
+      "guides": [
+        {
+          "title": "Lightning Arrow Deadeye",
+          "skill": "Lightning Arrow",
+          "asc": "Deadeye",
+          "url": "https://maxroll.gg/poe2/build-guides/lightning-arrow-deadeye-leveling-build-guide",
+          "site": "Maxroll",
+          "updated": "04.09.2026"
+        },
+        {
+          "title": "Explosive & Gas Grenade Ranger",
+          "skill": "Explosive Grenade, Gas Grenade",
+          "asc": "",
+          "url": "https://maxroll.gg/poe2/build-guides/explosive-grenade-gas-grenade-ranger-leveling-build-guide",
+          "site": "Maxroll",
+          "updated": "04.09.2026"
+        },
+        {
+          "title": "Lightning Arrow Deadeye (Fubgun)",
+          "skill": "Lightning Arrow",
+          "asc": "Deadeye",
+          "url": "https://mobalytics.gg/poe-2/builds/fubgun-deadeye-leveling",
+          "site": "Mobalytics · Fubgun",
+          "updated": "27.11.2026",
+          "cross": true,
+          "note": "Laut Autor mit Ranger oder Huntress spielbar, auch in SSF."
+        },
+        {
+          "title": "Ice Shot Deadeye Leveling (Fubgun)",
+          "skill": "Lightning Arrow → Ice Shot",
+          "asc": "Deadeye",
+          "url": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye-leveling-guide",
+          "site": "Mobalytics · Fubgun",
+          "updated": "27.11.2026"
+        },
+        {
+          "title": "Gas Grenade Pathfinder",
+          "skill": "Gas Grenade",
+          "asc": "Pathfinder",
+          "url": "https://mobalytics.gg/poe-2/builds/dreamcore-gas-grenade-pathfinder",
+          "site": "Mobalytics · Dreamcore",
+          "updated": "24.11.2026"
+        },
+        {
+          "title": "Any Class Twink Leveling",
+          "skill": "Twister oder Lightning Arrow",
+          "asc": "",
+          "url": "https://mobalytics.gg/poe-2/profile/nicktew/builds/gemling-twink-leveling",
+          "site": "Mobalytics · NickTew",
+          "updated": "13.07.2026",
+          "cross": true,
+          "note": "Für Zweit-Charaktere: Ausrüstung kostete laut Autor ca. 8 Div (vor allem das Juwel für den Ranger-Start)."
+        }
+      ]
+    },
+    {
+      "class": "Mercenary",
+      "guides": [
+        {
+          "title": "Grenade Mercenary (alle Ascendancies)",
+          "skill": "Granaten",
+          "asc": "Witchhunter / Tactician / Gemling Legionnaire",
+          "url": "https://maxroll.gg/poe2/build-guides/grenade-mercenary-leveling-guide",
+          "site": "Maxroll",
+          "updated": "04.09.2026"
+        },
+        {
+          "title": "Explosive & Gas Grenade Mercenary",
+          "skill": "Explosive Grenade, Gas Grenade",
+          "asc": "",
+          "url": "https://maxroll.gg/poe2/build-guides/explosive-grenade-gas-grenade-mercenary-leveling-build-guide",
+          "site": "Maxroll",
+          "updated": "04.09.2026"
+        },
+        {
+          "title": "Grenades Leveling (Speedrun)",
+          "skill": "Granaten",
+          "asc": "",
+          "url": "https://mobalytics.gg/poe-2/builds/mercenary-grenades-leaguestarter",
+          "site": "Mobalytics · GuyThatDies",
+          "updated": "06.09.2026"
+        },
+        {
+          "title": "Twister Mercenary",
+          "skill": "Twister (Speer)",
+          "asc": "",
+          "url": "https://mobalytics.gg/poe-2/builds/twister-mercenary-levelling",
+          "site": "Mobalytics · GuyThatDies",
+          "updated": "24.10.2026",
+          "cross": true,
+          "note": "Speer-Skills auf dem Mercenary."
+        },
+        {
+          "title": "Mercenary ohne Granaten",
+          "skill": null,
+          "asc": "Tactician",
+          "url": "https://mobalytics.gg/poe-2/builds/no-grenades-mercenary-leveling-build",
+          "site": "Mobalytics · Spud the King",
+          "updated": "11.06.2026",
+          "note": "Auch für Gemling Legionnaire und Witchhunter."
+        },
+        {
+          "title": "Grenades Gemling (Level 1 bis Endgame)",
+          "skill": "Granaten",
+          "asc": "Gemling Legionnaire",
+          "url": "https://mobalytics.gg/poe-2/builds/deadrabbit-grenades-gemling-league-starter",
+          "site": "Mobalytics · DEADRABB1T",
+          "updated": "24.11.2026"
+        }
+      ]
+    },
+    {
+      "class": "Huntress",
+      "guides": [
+        {
+          "title": "Spear Huntress",
+          "skill": "Speer-Skills",
+          "asc": "Amazon",
+          "url": "https://maxroll.gg/poe2/build-guides/spear-huntress-leveling-guide",
+          "site": "Maxroll",
+          "updated": "04.09.2026"
+        },
+        {
+          "title": "Explosive & Gas Grenade Huntress",
+          "skill": "Explosive Grenade, Gas Grenade",
+          "asc": "Amazon",
+          "url": "https://maxroll.gg/poe2/build-guides/explosive-grenade-gas-grenade-huntress-leveling-build-guide",
+          "site": "Maxroll",
+          "updated": "04.09.2026"
+        },
+        {
+          "title": "Lightning Arrow Deadeye (Fubgun)",
+          "skill": "Lightning Arrow",
+          "asc": "Deadeye",
+          "url": "https://mobalytics.gg/poe-2/builds/fubgun-deadeye-leveling",
+          "site": "Mobalytics · Fubgun",
+          "updated": "27.11.2026",
+          "cross": true,
+          "note": "Laut Autor mit Ranger oder Huntress spielbar, auch in SSF."
+        },
+        {
+          "title": "Twister Huntress Levelling",
+          "skill": "Twister",
+          "asc": "",
+          "url": "https://mobalytics.gg/poe-2/builds/twister-huntress-levelling",
+          "site": "Mobalytics · GuyThatDies",
+          "updated": "23.10.2026"
+        },
+        {
+          "title": "Glacial Lance Ritualist",
+          "skill": "Glacial Lance",
+          "asc": "Ritualist",
+          "url": "https://mobalytics.gg/poe-2/builds/misoxshiru-glacial-lance-ritualist",
+          "site": "Mobalytics · MisoxShiru",
+          "updated": "01.09.2026"
+        },
+        {
+          "title": "Any Class Twink Leveling",
+          "skill": "Twister oder Lightning Arrow",
+          "asc": "",
+          "url": "https://mobalytics.gg/poe-2/profile/nicktew/builds/gemling-twink-leveling",
+          "site": "Mobalytics · NickTew",
+          "updated": "13.07.2026",
+          "cross": true,
+          "note": "Für Zweit-Charaktere: Ausrüstung kostete laut Autor ca. 8 Div (vor allem das Juwel für den Ranger-Start)."
+        }
+      ]
+    },
+    {
+      "class": "Druid",
+      "guides": [
+        {
+          "title": "Shapeshift Druid",
+          "skill": "Gestaltwandel",
+          "asc": "Shaman",
+          "url": "https://maxroll.gg/poe2/build-guides/the-shapeshift-druid-leveling-guide",
+          "site": "Maxroll",
+          "updated": "04.09.2026"
+        },
+        {
+          "title": "Demon Calamity Bear Shaman",
+          "skill": "Demon Calamity / Bär",
+          "asc": "Shaman",
+          "url": "https://maxroll.gg/poe2/build-guides/demon-calamity-bear-shaman-build-guide",
+          "site": "Maxroll",
+          "updated": "27.09.2026",
+          "endgame": true
+        },
+        {
+          "title": "Plant Oracle Leveling",
+          "skill": "Pflanzen-Skills",
+          "asc": "Oracle",
+          "url": "https://mobalytics.gg/poe-2/builds/plant-oracle-druid-leveling-build-guide",
+          "site": "Mobalytics · Raxxanterax",
+          "updated": "30.10.2026"
+        },
+        {
+          "title": "Plants Oracle (Level 1 bis Endgame)",
+          "skill": "Pflanzen-Skills",
+          "asc": "Oracle",
+          "url": "https://mobalytics.gg/poe-2/builds/deadrabbit-spellcaster-druid",
+          "site": "Mobalytics · DEADRABB1T",
+          "updated": "19.11.2026"
+        },
+        {
+          "title": "Bear Shaman – Leaguestart bis Endgame",
+          "skill": "Bär",
+          "asc": "Shaman",
+          "url": "https://mobalytics.gg/poe-2/builds/bear-druid-build-league-starter-to-endgame",
+          "site": "Mobalytics · Ronarray",
+          "updated": "01.09.2026"
+        },
+        {
+          "title": "Wolfman",
+          "skill": "Wolf",
+          "asc": "",
+          "url": "https://mobalytics.gg/poe-2/builds/woolie-wolfman",
+          "site": "Mobalytics · Woolie",
+          "updated": "30.08.2026"
+        }
+      ]
+    }
+  ],
+  "levelingMore": [["Alle Maxroll-Build-Guides", "https://maxroll.gg/poe2/build-guides"], ["Leveling-Videos (poebuilds.cc)", "https://www.poebuilds.cc/poe2/leveling?skill=Leveling+Guides"]],
+  "levelingTips": [
+    "Für Leveling ist ein Skill mit großer Fläche oder Projektilen meist schneller als der Endgame-Skill – erst ab den Maps umbauen.",
+    "Resistenzen ab Akt 2 im Blick behalten; Ende der Kampagne sollten sie gecappt sein.",
+    "Gems mit Uncut Gems auf aktuellem Level halten; Supports früh stecken.",
+    "Mit dem Build-Plan der App (PoB-Code des Guides importieren) siehst du im Spiel, welche Passivpunkte und Gems als Nächstes kommen."
+  ],
+  "meta": [
+    {
+      "slot": "Handschuhe",
+      "name": "+2 Projectile Skills",
+      "base": "Secured Wraps",
+      "ilvl": "82+",
+      "builds": "Projektil-Builds (Bogen, Speer, Zauber-Projektile)",
+      "mods": [
+        {
+          "a": "",
+          "text": "+2 to Level of all Projectile Skills"
+        },
+        {
+          "a": "",
+          "text": "Increased Projectile Damage (T1)"
+        },
+        {
+          "a": "",
+          "text": "Increased Projectile Speed (T2)"
+        },
+        {
+          "a": "",
+          "text": "Projectiles Pierce an additional Target"
+        },
+        {
+          "a": "",
+          "text": "Lightning Resistance"
+        }
+      ],
+      "steps": [
+        "Weiße, nicht korrumpierte Basis mit 2 Sockeln und hohem Item-Level besorgen",
+        "Kolr's Hunt in einen Sockel setzen – die Handschuhe können dann Marksman-Mods rollen",
+        "Perfect Orb of Transmutation, danach Perfect Orb of Augmentation; schlechte Mods mit Orb of Annulment entfernen und neu versuchen",
+        "Greater oder Perfect Regal Orb → Rare",
+        "Fehlt +2 Projectile Skills noch: mit Chaos Orbs tauschen, bis der Mod da ist (kann teuer werden)",
+        "Desecrated-Mod hinzufügen, noch nicht enthüllen; mit Exalted Orbs auf 6 Mods auffüllen",
+        "Mit Omen of Abyssal Echoes am Well of Souls enthüllen und den besten von drei nehmen",
+        "Qualität auf 20 %, optional Divine Orbs; Vaal Orb nur, wenn Verlust verkraftbar ist (Chance auf 3. Sockel)"
+      ],
+      "date": "14.06.2026",
+      "patch": "0.5",
+      "source": [
+        "Gamesfuze",
+        "https://gamesfuze.com/guides/path-of-exile-2-0-5-how-to-craft-2-projectile-skill-gloves/"
+      ],
+      "note": "Die Quelle nutzt War Wraps als Basis; jede gute Evasion/ES-Handschuh-Basis geht.",
+      "modsFrom": "Target mods taken from an example item (Kraken Palm)",
+      "rune": "Kolr's Hunt"
+    },
+    {
+      "slot": "Körperrüstung",
+      "name": "Energy Shield (budget)",
+      "base": "Vile Robe",
+      "ilvl": null,
+      "builds": "Energy Shield builds",
+      "mods": [
+        {
+          "a": "prefix",
+          "text": "Flat maximum Energy Shield (high tier)"
+        },
+        {
+          "a": "prefix",
+          "text": "% increased Energy Shield (essence)"
+        },
+        {
+          "a": "prefix",
+          "text": "Hybrid % Energy Shield or Spirit (desecrated)"
+        },
+        {
+          "a": "suffix",
+          "text": "Resistance"
+        },
+        {
+          "a": "suffix",
+          "text": "Resistance"
+        },
+        {
+          "a": "suffix",
+          "text": "Resistance"
+        }
+      ],
+      "steps": [
+        "Magic Vile Robe of a high item level with high tier flat Energy Shield and a resistance",
+        "Use a % Energy Shield essence – the robe becomes rare",
+        "Omen of Sinistral Necromancy + Preserved Rib for a Desecrated prefix",
+        "Reveal it and hope for hybrid % Energy Shield, on a body armour also Spirit",
+        "Omen of Greater Exaltation + Exalted Orb for the two open suffixes (resistances)"
+      ],
+      "date": "27.06.2026",
+      "patch": "0.5",
+      "source": [
+        "Mobalytics · PaintMasterPoE",
+        "https://mobalytics.gg/poe-2/profile/paintmaster/guides/recoup-chronomancer-gear-crafting-guide"
+      ],
+      "note": "Check the price of the finished item first. Other way from the source: buy a Vile Robe with two high tier Energy Shield prefixes and one open, desecrate the third, then fill the suffixes."
+    },
+    {
+      "slot": "Körperrüstung",
+      "name": "Evasion / Energy Shield",
+      "base": "Falconer's Jacket",
+      "ilvl": "78+",
+      "builds": "Evasion- und Hybrid-Builds (Deadeye, Monk)",
+      "mods": [
+        {
+          "a": "prefix",
+          "text": "% increased Evasion / Energy Shield (T1)"
+        },
+        {
+          "a": "prefix",
+          "text": "Flat Evasion / Energy Shield"
+        },
+        {
+          "a": "prefix",
+          "text": "Hybrid-Defensivmod"
+        },
+        {
+          "a": "suffix",
+          "text": "Resistenz"
+        },
+        {
+          "a": "suffix",
+          "text": "Resistenz"
+        },
+        {
+          "a": "suffix",
+          "text": "Deflection Rating oder Resistenz"
+        }
+      ],
+      "steps": [
+        "Basis: reine Evasion (Slipstrike Vest, ilvl 79) oder Evasion/ES (Falconer's Jacket, ilvl 78)",
+        "Perfect Transmute + Augment, bis der Präfix T1 %- oder flacher Defensivwert ist (kein Hybrid); Suffix Resistenz oder Deflection",
+        "Eine Greater-Resistenz-Essenz",
+        "Omen of Dextral Necromancy + Preserved Rib (noch nicht enthüllen)",
+        "Omen of Homogenising Exaltation + Greater Exaltation + Greater Exalted Orb für die Präfixe",
+        "Suffix mit Abyssal Echoes enthüllen (Deflection oder Resistenz)"
+      ],
+      "date": "10.09.2025",
+      "patch": "vor 0.5",
+      "source": [
+        "Mobalytics · Fubgun",
+        "https://mobalytics.gg/poe-2/profile/fubgun/guides/crafting-guide-for-lightning-arrow-deadeye"
+      ],
+      "warn": "Old guide from September 2025 (before patch 0.5). Checked 30 Nov 2026: no Maxroll or Mobalytics craft for this slot on 0.5 found – Fubgun's current guide only says to buy the highest evasion chest. Check steps that use essences before you try them."
+    },
+    {
+      "slot": "Helm",
+      "name": "Energy Shield (cheap)",
+      "base": null,
+      "ilvl": "78+",
+      "builds": "Energy Shield builds, also good to sell",
+      "mods": [
+        {
+          "a": "prefix",
+          "text": "+ maximum Energy Shield (tier 1)"
+        },
+        {
+          "a": "prefix",
+          "text": "% increased Energy Shield"
+        },
+        {
+          "a": "prefix",
+          "text": "Hybrid % Energy Shield (desecrated)"
+        },
+        {
+          "a": "suffix",
+          "text": "Rarity or resistance"
+        },
+        {
+          "a": "suffix",
+          "text": "Resistance"
+        }
+      ],
+      "steps": [
+        "Base with tier 1 flat Energy Shield: buy it, or make it with Transmutation and Augmentation",
+        "Greater Essence of Enhancement",
+        "Omen of Sinistral Necromancy + Preserved Rib",
+        "Reveal and take any hybrid % Energy Shield modifier",
+        "Tier 1 hybrid: Perfect Exalted Orb + Omen of Greater Exaltation, otherwise a Greater Exalted Orb, for the suffixes",
+        "Very good result: Vaal Infusers for quality (it can corrupt but not ruin the item; add the socket first)"
+      ],
+      "date": "28.11.2026",
+      "patch": "0.5.5",
+      "source": [
+        "Mobalytics · Fubgun",
+        "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye"
+      ],
+      "note": "The build later takes the passive Subterfuge Mask (evasion from the Energy Shield of the helmet) and aims for about 450 Energy Shield."
+    },
+    {
+      "slot": "Stiefel",
+      "name": "Movement Speed + resistances",
+      "base": null,
+      "ilvl": "82",
+      "builds": "Every build, any boot base",
+      "mods": [
+        {
+          "a": "prefix",
+          "text": "35 % increased Movement Speed",
+          "must": true
+        },
+        {
+          "a": "suffix",
+          "text": "High resistance"
+        },
+        {
+          "a": "suffix",
+          "text": "Chaos Resistance (Greater Essence of Ruin)"
+        }
+      ],
+      "steps": [
+        "Start with magic boots that have 30 % Movement Speed or more (35 % is best) and a good resistance, item level 82",
+        "Buy them, or make them with Perfect Orb of Transmutation and Perfect Orb of Augmentation on good bases",
+        "Greater Essence of Ruin: the boots become rare with a guaranteed Chaos Resistance",
+        "Instead of Ruin: Greater Essence of the Body (life), of Enhancement (local defences) or of the Mind (mana)",
+        "Six-modifier rares without Movement Speed: a Preserved Rib replaces one at random – about 50 % to hit a prefix, then Movement Speed has to be among the three revealed"
+      ],
+      "date": "18.06.2026",
+      "patch": "0.5.2",
+      "source": [
+        "Maxroll · How to Craft",
+        "https://maxroll.gg/poe2/resources/how-to-craft-in-path-of-exile-2"
+      ],
+      "note": "No Greater Essence gives Movement Speed. Essence of Hysteria does, but is rare and expensive (the corrupted one gives only 30 % and works at random). An item holds only one Desecrated modifier."
+    },
+    {
+      "slot": "Amulett",
+      "name": "+3 Projectile Skills + Spirit",
+      "base": null,
+      "ilvl": "80–82",
+      "builds": "Projectile builds (e.g. Ice Shot Deadeye)",
+      "mods": [
+        {
+          "a": "prefix",
+          "text": "+(30–50) to Spirit",
+          "must": true
+        },
+        {
+          "a": "prefix",
+          "text": "Global Defences (Essence of Enhancement)"
+        },
+        {
+          "a": "prefix",
+          "text": "Any wanted prefix (desecrated)"
+        },
+        {
+          "a": "suffix",
+          "text": "+3 to Level of all Projectile Skills (fractured)"
+        },
+        {
+          "a": "suffix",
+          "text": "Resistance"
+        },
+        {
+          "a": "suffix",
+          "text": "Resistance"
+        }
+      ],
+      "grantBases": [
+        ["Lament Amulet", "-1 Prefix Modifier allowed", [
+          "Step 1: buy the fractured amulet on this base. The target has only 2 prefixes (Spirit and Global Defences), so there is no wish prefix.",
+          "Step 8: skip it. Both prefix slots are already full."
+        ]],
+        ["Portent Amulet", "-1 Suffix Modifier allowed", [
+          "Step 1: buy the fractured amulet on this base. The target has only one resistance next to +3 Projectile Skills.",
+          "Step 7: one resistance is enough.",
+          "Step 8: add Omen of Sinistral Necromancy, so the Collarbone adds a prefix."
+        ]],
+        ["Absent Amulet", "-1 Prefix Modifier allowed, -1 Suffix Modifier allowed", [
+          "Step 1: buy the fractured amulet on this base. The target is Spirit, Global Defences, +3 Projectile Skills and one resistance.",
+          "Step 7: one resistance is enough.",
+          "Step 8: skip it. Both prefix slots are already full."
+        ]]
+      ],
+      "steps": [
+        "Buy or fracture an amulet with +3 to Level of all Projectile Skills (item level 82 for tier 1 resistances)",
+        "Orbs of Annulment until only the fractured modifier and one other remain",
+        "Chaos Orbs until Spirit is tier 1 or 2",
+        "Omen of Dextral Exaltation + Exalted Orb: one suffix, which the essence will replace",
+        "Omen of Dextral Crystallisation + Perfect Essence of Enhancement",
+        "Catalyst of the wanted element (Tul, Xoph or Esh) up to 20 % quality",
+        "Perfect Exalted Orb + Omen of Dextral Exaltation + Omen of Catalysing Exaltation for a resistance, twice; remove misses with an Orb of Annulment, or Collarbone + Omen of Dextral Necromancy + Omen of Light",
+        "Last prefix: Collarbone with Omen of Abyssal Echoes; remove misses with Omen of Light and repeat"
+      ],
+      "date": "28.11.2026",
+      "patch": "0.5.5",
+      "source": [
+        "Mobalytics · Fubgun",
+        "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye"
+      ],
+      "note": "Expensive but mostly predictable according to the source; one fractured base is all it needs."
+    },
+    {
+      "slot": "Bogen",
+      "name": "Physical + elemental (non-crit)",
+      "base": "Obliterator Bow",
+      "ilvl": "75+",
+      "builds": "Ice Shot and other bow builds",
+      "mods": [
+        {
+          "a": "prefix",
+          "text": "% increased Physical Damage (high)"
+        },
+        {
+          "a": "prefix",
+          "text": "Flat Physical Damage (tier 3, essence)"
+        },
+        {
+          "a": "prefix",
+          "text": "Flat Cold Damage (desecrated)"
+        },
+        {
+          "a": "suffix",
+          "text": "Attack Speed, crit or projectile levels"
+        },
+        {
+          "a": "suffix",
+          "text": "Random slam"
+        }
+      ],
+      "steps": [
+        "Obliterator or Warmonger Bow with high % Physical Damage: buy it, or Transmutation and Augmentation until one appears (augment before the essence)",
+        "Greater Essence of Abrasion for tier 3 flat physical damage",
+        "Omen of Sinistral Necromancy + Jawbone: reveal high flat elemental damage (cold is best); add Omen of Abyssal Echoes if the price allows",
+        "Omen of Greater Exaltation + Greater or Perfect Exalted Orb for the last two modifiers"
+      ],
+      "date": "28.11.2026",
+      "patch": "0.5.5",
+      "source": [
+        "Mobalytics · Fubgun",
+        "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye"
+      ],
+      "note": "Source: since the crafting nerfs a really good bow takes luck, decent ones are still possible."
+    },
+    {
+      "slot": "Bogen",
+      "name": "Crit bow",
+      "base": "Obliterator Bow",
+      "ilvl": "75+",
+      "builds": "Crit bow builds",
+      "mods": [
+        {
+          "a": "prefix",
+          "text": "% increased Physical Damage (high)"
+        },
+        {
+          "a": "prefix",
+          "text": "Flat Physical Damage (desecrated)"
+        },
+        {
+          "a": "suffix",
+          "text": "Critical Hit Chance (tier 3, essence)"
+        },
+        {
+          "a": "suffix",
+          "text": "Random slam"
+        }
+      ],
+      "steps": [
+        "Obliterator or Warmonger Bow with high % Physical Damage: buy it, or Transmutation and Augmentation until one appears (augment before the essence)",
+        "Greater Essence of Seeking for tier 3 Critical Hit Chance",
+        "Omen of Sinistral Necromancy + Jawbone: reveal high flat physical damage (high flat elemental damage also works); an Ancient Jawbone is cheap early in a league",
+        "Omen of Greater Exaltation + Greater or Perfect Exalted Orb for the last two modifiers"
+      ],
+      "date": "28.11.2026",
+      "patch": "0.5.5",
+      "source": [
+        "Mobalytics · Fubgun",
+        "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye"
+      ],
+      "note": "Source: since the crafting nerfs a really good bow takes luck, decent ones are still possible."
+    },
+    {
+      "slot": "Köcher",
+      "name": "Bow Damage + Crit (cheap)",
+      "base": "Visceral Quiver",
+      "ilvl": "75+",
+      "builds": "Bow builds",
+      "mods": [
+        {
+          "a": "prefix",
+          "text": "Flat damage or % increased Bow Damage"
+        },
+        {
+          "a": "prefix",
+          "text": "Projectile Speed"
+        },
+        {
+          "a": "prefix",
+          "text": "Any good prefix"
+        },
+        {
+          "a": "suffix",
+          "text": "+ skill levels or Critical Hit Chance"
+        },
+        {
+          "a": "suffix",
+          "text": "Attack Speed"
+        },
+        {
+          "a": "suffix",
+          "text": "Critical Hit Chance or Damage"
+        }
+      ],
+      "steps": [
+        "Perfect (or Greater) Transmutation and Augmentation until two good modifiers: flat damage or % Bow Damage, plus + levels, crit or Attack Speed",
+        "Perfect Regal Orb and hope for a third good one, best a suffix",
+        "Bad third modifier: a Greater Chaos Orb can swap it – 2 in 3 to ruin the item",
+        "Omen of Dextral Necromancy + Jawbone; with three great modifiers add Omen of Abyssal Echoes",
+        "Good suffix revealed: consider Perfect Exalted Orb + Omen of Greater Exaltation to finish"
+      ],
+      "date": "28.11.2026",
+      "patch": "0.5.5",
+      "source": [
+        "Mobalytics · Fubgun",
+        "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye"
+      ],
+      "note": "Mostly luck, but the cheapest way to a great quiver according to the source; expect many average results."
+    },
+    {
+      "slot": "Jewel",
+      "name": "Crit jewel (attacks)",
+      "base": "Emerald",
+      "ilvl": null,
+      "builds": "Crit bow builds (expensive)",
+      "mods": [
+        {
+          "a": "prefix",
+          "text": "One damage prefix (projectile, elemental, attack or against Rare enemies)"
+        },
+        {
+          "a": "prefix",
+          "text": "Increased Effect of Suffixes (Potent Liquid Ferocity)"
+        },
+        {
+          "a": "suffix",
+          "text": "Critical Damage Bonus for attacks, 20 % (fractured)"
+        },
+        {
+          "a": "suffix",
+          "text": "Increased Critical Hit Chance"
+        },
+        {
+          "a": "suffix",
+          "text": "Attack Speed (desecrated)"
+        }
+      ],
+      "steps": [
+        "Buy or fracture an Emerald with 20 % Critical Damage Bonus for attacks",
+        "Chaos Orbs until increased Critical Hit Chance appears",
+        "With 4 modifiers use Potent Liquid Contempt (it should add \"+1 Suffix Allowed\"); if a crit suffix is lost, go back to step 2",
+        "Preserved Cranium with Omen of Abyssal Echoes, and Omen of Light to retry, until you reveal Attack Speed",
+        "Omen of Sinistral Annulment + Orb of Annulment to remove a prefix (twice if you missed the +1 suffix)",
+        "Once the \"+1 Suffix Allowed\" prefix is gone, use Exalted Orbs until there are 5 modifiers",
+        "Chaos Orbs for one good prefix",
+        "Potent Liquid Ferocity: 50 % to finish; if the good prefix is lost, go back to step 7"
+      ],
+      "date": "28.11.2026",
+      "patch": "0.5.5",
+      "source": [
+        "Mobalytics · Fubgun",
+        "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye"
+      ],
+      "note": "What the two liquids add is described in the 0.5 budget guide by PaintMasterPoE. Chaos Orbs keep all three suffixes in step 7."
+    },
+    {
+      "slot": "Caster-Waffe",
+      "name": "Stab / Wand (Budget)",
+      "base": "Gelid Staff",
+      "ilvl": "70+",
+      "builds": "Zauber-Builds (Basis passend zum Element wählen)",
+      "mods": [
+        {
+          "a": "prefix",
+          "text": "% Extra Damage / Spell Damage"
+        },
+        {
+          "a": "prefix",
+          "text": "% Elementar-Damage"
+        },
+        {
+          "a": "prefix",
+          "text": "dritter Schadens-Mod"
+        },
+        {
+          "a": "suffix",
+          "text": "+5–6 to Level of all … Spell Skills"
+        },
+        {
+          "a": "suffix",
+          "text": "Critical Hit Chance for Spells"
+        },
+        {
+          "a": "suffix",
+          "text": "Cast Speed (desecrated)"
+        }
+      ],
+      "steps": [
+        "Magischen Stab mit +5–6 Zauber-Level kaufen (ilvl 70+), Präfix leer oder gut",
+        "Ohne Präfix: Perfect Orb of Augmentation – bei Mana lieber einen neuen Stab nehmen",
+        "Greater Essence of Seeking für Crit",
+        "Desecrate mit Omen of Dextral Necromancy, noch nicht enthüllen",
+        "Greater Exalted Orb + Omen of Greater Exaltation für zwei Präfixe",
+        "Suffix mit Omen of Abyssal Echoes enthüllen (Cast Speed)"
+      ],
+      "date": "27.06.2026",
+      "patch": "0.5",
+      "source": [
+        "Mobalytics · PaintMasterPoE",
+        "https://mobalytics.gg/poe-2/profile/paintmaster/guides/recoup-chronomancer-gear-crafting-guide"
+      ],
+      "note": "Bases mit nur einem Schadenstyp (z. B. Gelid Staff = Cold) treffen die gewünschten Mods leichter."
+    },
+    {
+      "slot": "Fokus",
+      "name": "+2 Spells + Crit (Budget)",
+      "base": null,
+      "ilvl": null,
+      "builds": "Zauber-Builds mit Wand/Zepter",
+      "mods": [
+        {
+          "a": "prefix",
+          "text": "Spell Damage / Energy Shield"
+        },
+        {
+          "a": "prefix",
+          "text": "Cold oder Lightning Damage"
+        },
+        {
+          "a": "suffix",
+          "text": "+2 to Level of all Spell Skills"
+        },
+        {
+          "a": "suffix",
+          "text": "Critical Hit Chance for Spells"
+        },
+        {
+          "a": "suffix",
+          "text": "Cast Speed oder Resistenz (desecrated)"
+        }
+      ],
+      "steps": [
+        "Magischen Fokus mit +2 Zauber-Level kaufen",
+        "Ohne Präfix: Perfect Orb of Augmentation",
+        "Greater Essence of Seeking",
+        "Preserved Rib + Omen of Dextral Necromancy, noch nicht enthüllen",
+        "Greater Exalted Orb + Omen of Greater Exaltation",
+        "Bei guten Präfixen mit Omen of Abyssal Echoes enthüllen"
+      ],
+      "date": "27.06.2026",
+      "patch": "0.5",
+      "source": [
+        "Mobalytics · PaintMasterPoE",
+        "https://mobalytics.gg/poe-2/profile/paintmaster/guides/recoup-chronomancer-gear-crafting-guide"
+      ]
+    },
+    {
+      "slot": "Nahkampfwaffe",
+      "name": "Physisch + Skill-Level (Budget)",
+      "base": null,
+      "ilvl": null,
+      "builds": "Streitkolben-, Speer- und Stab-Nahkampf",
+      "mods": [
+        {
+          "a": "prefix",
+          "text": "% increased Physical Damage (140–150 %+)"
+        },
+        {
+          "a": "prefix",
+          "text": "Flat Physical Damage (Essenz)"
+        },
+        {
+          "a": "prefix",
+          "text": "Hybrid % Physical / Accuracy"
+        },
+        {
+          "a": "suffix",
+          "text": "freie Slams / vorhandene Mods"
+        }
+      ],
+      "steps": [
+        "Magische Waffe mit gutem Basistyp und möglichst viel % Physical Damage kaufen",
+        "Greater Essence of Abrasion",
+        "Desecrate mit Omen of Sinistral Necromancy",
+        "Zwei Greater Exalted Orbs",
+        "Präfix enthüllen – am besten Hybrid % Physical"
+      ],
+      "date": "27.06.2026",
+      "patch": "0.5",
+      "source": [
+        "Mobalytics · PaintMasterPoE",
+        "https://mobalytics.gg/poe-2/profile/paintmaster/guides/recoup-chronomancer-gear-crafting-guide"
+      ]
+    }
+  ],
+  "crafting": [
+    { "name": "Starke Waffe aus magischer Basis", "item": "Waffe (z.B. Bogen)", "budget": "Starter", "cost": "ca. 26 Ex + Essenzen/Omens",
+      "goal": "Ein starker Schadens-Mod (hohes % physisch, flacher Elementarschaden oder Angriffstempo) plus gute Rare-Mods.",
+      "need": ["Blacksmith's Whetstone ×4", "Transmutation ×4", "Augmentation ×4", "Regal ×2", "Exalted ×3"],
+      "steps": ["Weiße Basis mit möglichst hohem Item-Level auf 20 % Qualität bringen", "Transmute → magisch", "Augment für den zweiten Mod; nur behalten, wenn ein starker Schadens-Mod dabei ist, sonst neu anfangen", "Regal, wenn beide Mods passen", "Freie Plätze mit Exalts füllen; einen schlechten Mod später per Chaos tauschen"],
+      "source": ["Timesaver – Crafting", "https://timesaver.gg/tools/poe-2/crafting"] },
+    { "name": "Resistenzen auf Stiefel/Handschuhe", "item": "Stiefel, Handschuhe", "budget": "Starter", "cost": "ca. 13 Ex + Essenz",
+      "goal": "Life plus zwei gecappte Resistenzen.",
+      "need": ["Transmutation ×2", "Augmentation ×2", "Essenz der fehlenden Resistenz ×1", "Exalted ×4"],
+      "steps": ["Basis per Transmute/Augment zu einem magischen Item mit einem guten Mod machen", "Essenz der fehlenden Resistenz anwenden → Rare mit garantierter Resistenz", "Mit Exalts weitere Resistenzen (Suffixe) anstreben", "Aufhören, sobald die Resistenzen passen"],
+      "source": ["Timesaver – Crafting", "https://timesaver.gg/tools/poe-2/crafting"] },
+    { "name": "Movement-Speed-Stiefel mit garantierter Resistenz", "item": "Stiefel", "budget": "Mittel", "cost": "ca. 30 Ex (Basis um 5 Ex)",
+      "goal": "30–35 % Bewegungsgeschwindigkeit plus starke Resistenz.",
+      "need": ["Magische Stiefel mit 30 %+ MS (Item-Level 82)", "Greater Essence (Ruin / Insulation / Thawing / Grounding)", "Exalted Orbs"],
+      "steps": ["Im Trade magische Stiefel mit 30 %+ MS, iLvl 82 und einer Resistenz suchen", "Greater Essence für die gewünschte Resistenz anwenden (MS selbst gibt es nicht per Essenz)", "Freie Suffixe mit Exalts füllen", "Nur bei schlechten Werten Divine nutzen"],
+      "source": ["Maxroll – How to Craft", "https://maxroll.gg/poe2/resources/how-to-craft-in-path-of-exile-2"] },
+    { "name": "Stiefel ohne MS retten (Preserved Rib)", "item": "Stiefel", "budget": "Starter", "cost": "1 Preserved Rib (günstig)",
+      "goal": "Gedroppten Stiefeln mit 6 Mods nachträglich 25 %+ MS geben.",
+      "need": ["Preserved Rib"],
+      "steps": ["Rare-Stiefel mit 6 Mods ohne MS nehmen", "Preserved Rib benutzen – ersetzt einen zufälligen Mod (ca. 50/50 Präfix)", "Wurde ein Präfix ersetzt, ist MS unter den drei angebotenen Optionen", "Beste Option wählen oder verwerfen"],
+      "source": ["Maxroll – How to Craft", "https://maxroll.gg/poe2/resources/how-to-craft-in-path-of-exile-2"] },
+    { "name": "Caster-Amulett", "item": "Amulett", "budget": "Mittel", "cost": "ca. 1 Div + Essenz/Omen",
+      "goal": "Caster-Mods: +Skill-Level, Zauberschaden, Zaubertempo.",
+      "need": ["Transmutation ×3", "Augmentation ×3", "Essence of Sorcery (optional Greater)", "Omen of Dextral/Sinistral Exaltation", "Exalted ×3", "Divine ×1"],
+      "steps": ["Amulett mit hohem Item-Level und passendem Implicit per Transmute/Augment anfangen", "Essence of Sorcery für einen garantierten Caster-Mod", "Vor jedem Exalt per Dextral (nur Suffix) bzw. Sinistral (nur Präfix) Exaltation steuern", "Bei niedrigen Werten Divine", "Schlechten Mod mit Annulment + Omen of Whittling entfernen"],
+      "source": ["Timesaver – Crafting", "https://timesaver.gg/tools/poe-2/crafting"] },
+    { "name": "Ring mit Life + Resistenzen", "item": "Ring", "budget": "Starter", "cost": "günstig",
+      "goal": "Life, Feuer-Resistenz und ein garantierter dritter Mod (z.B. Chaos-Resistenz oder Mana für Mind over Matter).",
+      "need": ["Greater/Perfect Transmutation", "Greater/Perfect Augmentation", "Greater Essence (Ruin, Grounding, Thawing, Insulation oder Mind)", "Exalted Orbs"],
+      "steps": ["Magischen Ring mit Life + Feuer-Resistenz herstellen (Greater/Perfect-Orbs lohnen sich auf Schmuck)", "Greater Essence für den dritten Mod anwenden", "Restliche Plätze mit Exalts füllen", "Hinweis: Life gibt es auf Ringen nicht per Essenz"],
+      "source": ["Maxroll – How to Craft", "https://maxroll.gg/poe2/resources/how-to-craft-in-path-of-exile-2"] },
+    { "name": "Profit-Crafting: Ringe in Serie", "item": "Ring", "budget": "Starter", "cost": "ca. 84 Ex für 15 Basen",
+      "goal": "Viele Ringe günstig anfangen, nur die Treffer weiter craften und verkaufen.",
+      "need": ["10–20 Ring-Basen (hohes Item-Level)", "Transmutation ×15", "Augmentation ×15", "Regal ×5", "Exalted ×4"],
+      "steps": ["Alle Basen per Transmute + Augment zu 2-Mod-Magic-Ringen machen", "In Treffer (hohes Life, Resistenz, Schaden) und Ausschuss sortieren", "Nur Treffer per Regal zu Rare", "Gute Ringe mit Exalts aufwerten und verkaufen"],
+      "source": ["Timesaver – Crafting", "https://timesaver.gg/tools/poe-2/crafting"] },
+    { "name": "Vorhandenes Rare verbessern", "item": "jedes Rare", "budget": "Mittel", "cost": "ca. 58 Ex + Omens",
+      "goal": "Ein getragenes Item gezielt aufwerten.",
+      "need": ["Exalted ×2", "Chaos ×2", "Artificer's Orb ×1", "Qualitäts-Currency"],
+      "steps": ["Freie Präfix/Suffix-Plätze und schlechte Mods zählen", "Freie Plätze mit Exalts füllen", "Einen schlechten Mod per Chaos (blind) oder Annulment + Whittling (gezielt) tauschen", "Artificer's Orb für einen Runen-Sockel, dann Qualität", "Frisst ein Chaos einen guten Mod: aufhören und neu bewerten"],
+      "source": ["Timesaver – Crafting", "https://timesaver.gg/tools/poe-2/crafting"] },
+    { "name": "Desecrated Mod hinzufügen", "item": "jedes Rare", "budget": "Teuer", "cost": "ca. 1,2 Div + Knochen",
+      "goal": "Einen starken Abyss-Mod (desecrated) auf ein fast fertiges Item.",
+      "need": ["Abyss-Knochen (Gnawed / Preserved / Ancient)", "optional Omen of Abyssal Echoes", "optional Annulment", "Divine ×1"],
+      "steps": ["Fast fertiges Rare mit einem freien Platz wählen", "Knochen benutzen und an der Well of Souls aufdecken", "Aus drei Angeboten wählen; mit Omen of Abyssal Echoes einmal neu würfeln", "Passt nichts: verwerfen (nur ein Desecrated Mod pro Item)", "Werte per Divine nachwürfeln"],
+      "source": ["Timesaver – Crafting", "https://timesaver.gg/tools/poe-2/crafting"] },
+    { "name": "Speer mit Accuracy (Desecration)", "item": "Speer", "budget": "Mittel", "cost": "Preserved Rib + Basis",
+      "goal": "Zusätzlicher Accuracy-Mod für Amazon-Speere.",
+      "need": ["Magischer Speer mit hoher Accuracy", "Preserved Rib", "optional Omen of Abyssal Echoes"],
+      "steps": ["Magischen Speer mit hoher Accuracy und gutem Suffix kaufen", "Preserved Rib für einen Desecrated Mod", "An der Well of Souls aufdecken (3 Optionen)", "Ggf. per Omen of Abyssal Echoes neu würfeln", "Mit Exalts/Divine fertig machen"],
+      "source": ["Maxroll – How to Craft", "https://maxroll.gg/poe2/resources/how-to-craft-in-path-of-exile-2"] },
+    { "name": "Juwelen", "item": "Juwel", "budget": "Starter", "cost": "günstig",
+      "goal": "Vier gute Mods (2 Präfixe, 2 Suffixe).",
+      "need": ["Transmutation", "Augmentation", "Regal", "Exalted", "optional Liquid Emotions"],
+      "steps": ["Transmute → Augment", "Regal, wenn beide Mods passen", "Mit Exalts auf 4 Mods", "Für einen bestimmten Mod Liquid Emotions nutzen (tauscht einen zufälligen Mod gegen einen garantierten)", "Keine Greater/Perfect-Orbs auf normale Juwelen verschwenden"],
+      "source": ["Maxroll – How to Craft", "https://maxroll.gg/poe2/resources/how-to-craft-in-path-of-exile-2"] }
+  ],
+  "glossary": [
+    ["Orb of Transmutation", "Normal → Magic mit einem zufälligen Mod."],
+    ["Orb of Augmentation", "Fügt einem Magic-Item den zweiten Mod hinzu."],
+    ["Regal Orb", "Magic → Rare, fügt einen Mod hinzu."],
+    ["Exalted Orb", "Fügt einem Rare einen Mod hinzu (max. 3 Präfixe + 3 Suffixe)."],
+    ["Chaos Orb", "Entfernt einen zufälligen Mod und fügt einen neuen hinzu."],
+    ["Orb of Annulment", "Entfernt einen zufälligen Mod."],
+    ["Orb of Alchemy", "Normal → Rare mit vier Mods."],
+    ["Divine Orb", "Würfelt die Zahlenwerte aller Mods neu, die Mods bleiben."],
+    ["Vaal Orb", "Korrumpiert – unvorhersehbar, danach nicht mehr veränderbar."],
+    ["Fracturing Orb", "Fixiert einen zufälligen Mod auf einem Rare mit mind. 4 Mods dauerhaft."],
+    ["Greater / Perfect Orbs", "Wie die normalen Orbs, aber der neue Mod hat eine höhere Mindeststufe."],
+    ["Artificer's Orb", "Fügt einen Runen-Sockel hinzu."],
+    ["Essenz", "Magic → Rare mit garantiertem Mod; Greater/Perfect rollen höher."],
+    ["Perfect Essence", "Entfernt einen Mod eines Rares und fügt einen starken garantierten Mod hinzu."],
+    ["Omen of Sinistral / Dextral Exaltation", "Nächster Exalt fügt nur ein Präfix bzw. nur ein Suffix hinzu."],
+    ["Omen of Greater Exaltation", "Nächster Exalt fügt zwei Mods hinzu."],
+    ["Omen of Homogenising Exaltation", "Nächster Exalt fügt einen Mod derselben Kategorie wie ein vorhandener hinzu."],
+    ["Omen of Whittling", "Nächstes Annulment entfernt den Mod mit dem niedrigsten Level."],
+    ["Omen of Sinistral / Dextral Erasure", "Nächstes Annulment entfernt nur ein Präfix bzw. nur ein Suffix."],
+    ["Omen of Light", "Nächstes Annulment entfernt einen Desecrated (Abyss-)Mod."],
+    ["Omen of Abyssal Echoes", "Einmal die drei angebotenen Desecration-Mods neu würfeln."],
+    ["Abyss-Knochen", "Gnawed / Preserved / Ancient: fügen an der Well of Souls einen Desecrated Mod hinzu (max. einer pro Item)."],
+    ["Flux", "Wandelt Desecrated-Resistenzen um (Blazing → Feuer, Chilling → Kälte, Crackling → Blitz, Void → Chaos)."]
+  ],
+  "craftingMore": [["Maxroll – How to Craft", "https://maxroll.gg/poe2/resources/how-to-craft-in-path-of-exile-2"], ["Timesaver – Crafting-Methoden & Kosten", "https://timesaver.gg/tools/poe-2/crafting"], ["Craft of Exile (Simulator)", "https://www.craftofexile.com/?game=poe2"], ["poe2db – Modifikatoren", "https://poe2db.tw/us/Modifiers"]]
+}
