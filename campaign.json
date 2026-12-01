@@ -1,0 +1,146 @@
+{
+  "updated": "2026-11-29",
+  "patch": "0.5",
+  "validUntil": "2026-12-11",
+  "totals": { "weapon": 24, "spirit": 100 },
+  "sources": [
+    { "name": "Maxroll: permanent stats from the campaign (updated 09/2026)", "url": "https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign" },
+    { "name": "BoostMatch: 0.5 campaign checklist (05/2026)", "url": "https://boostmatch.gg/blog/poe-2/articles/poe-2-0-5-campaign-checklist-all-rewards-skill-points" },
+    { "name": "PoE Vault: campaign difficulties and permanent buffs (no date)", "url": "https://www.poe-vault.com/poe2/guides/campaign-difficulties-and-permanent-buffs" }
+  ],
+  "acts": [
+    {
+      "id": "a1",
+      "name": "Act 1",
+      "entries": [
+        { "id": "a1-beira", "zone": "Clearfell", "task": "Kill Beira of the Rotten Pack", "reward": "+10% Cold Resistance", "gains": { "cold": 10 } },
+        { "id": "a1-crowbell", "zone": "Hunting Grounds", "task": "Kill Crowbell", "reward": "+2 weapon set passive points", "gains": { "weapon": 2 } },
+        { "id": "a1-king", "zone": "Freythorn", "task": "Kill The King in the Mists", "reward": "+30 Spirit", "gains": { "spirit": 30 } },
+        { "id": "a1-lute", "zone": "Ogham Farmlands", "task": "Find Una's Lute and bring it to Una", "reward": "+2 weapon set passive points", "gains": { "weapon": 2 } },
+        { "id": "a1-candlemass", "zone": "Ogham Manor", "task": "Kill Candlemass (click the Psalm of Madness to wake the boss)", "reward": "+20 maximum Life", "gains": { "life": 20 } }
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "Act 2",
+      "entries": [
+        { "id": "a2-kabala", "zone": "Keth", "task": "Kill Kabala, the Constrictor Queen", "reward": "+2 weapon set passive points", "gains": { "weapon": 2 } },
+        {
+          "id": "a2-relics", "zone": "Valley of the Titans", "task": "Bring the Kabala Clan Relic (Keth) and the Sun Clan Relic (Bone Pits) to the altar", "reward": "+1 Charm Slot and one bonus", "choice": "swap",
+          "options": [
+            { "label": "30% more Charm Charges gained", "gains": { "charm": 1 } },
+            { "label": "30% increased Charm Effect Duration", "gains": { "charm": 1 } }
+          ]
+        },
+        { "id": "a2-letter", "zone": "Deshar", "task": "Find the Final Letter and bring it to Shambrin", "reward": "+2 weapon set passive points", "gains": { "weapon": 2 } },
+        { "id": "a2-sisters", "zone": "Spires of Deshar", "task": "Use the shrine of the Sisters of Garukhan", "reward": "+10% Lightning Resistance", "gains": { "lightning": 10 } }
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "Act 3",
+      "entries": [
+        { "id": "a3-silverfist", "zone": "Jungle Ruins", "task": "Kill the Mighty Silverfist", "reward": "+2 weapon set passive points", "gains": { "weapon": 2 } },
+        { "id": "a3-ignagduk", "zone": "Azak Bog", "task": "Kill Ignagduk, the Bog Witch", "reward": "+30 Spirit", "gains": { "spirit": 30 }, "note": "One undated guide says +20; two current guides say +30." },
+        {
+          "id": "a3-venom", "zone": "Venom Crypts", "task": "Find the Venom Vial and bring it to Servi", "reward": "One bonus of your choice", "choice": "permanent",
+          "options": [
+            { "label": "25% increased Stun Threshold" },
+            { "label": "30% increased Elemental Ailment Threshold" },
+            { "label": "25% increased Mana Regeneration Rate" }
+          ]
+        },
+        { "id": "a3-blackjaw", "zone": "Jiquani's Machinarium", "task": "Place the small Soul Core on the stone altar and kill Blackjaw", "reward": "+10% Fire Resistance", "gains": { "fire": 10 } },
+        { "id": "a3-heart", "zone": "Aggorat", "task": "Sacrifice the Sacrificial Heart at the altar (the heart can also drop in Utzaal)", "reward": "+2 weapon set passive points", "gains": { "weapon": 2 } }
+      ]
+    },
+    {
+      "id": "a4",
+      "name": "Act 4",
+      "entries": [
+        { "id": "a4-omniphobia", "zone": "Journey's End", "task": "Kill Omniphobia, Fear Manifest", "reward": "+2 weapon set passive points", "gains": { "weapon": 2 } },
+        {
+          "id": "a4-shark", "zone": "Whakapanu Island", "task": "Kill the Great White One and bring the Shark Fin to Kaimana", "reward": "One defence bonus of your choice", "choice": "unknown",
+          "options": [
+            { "label": "30% increased Armour, Evasion and Energy Shield" },
+            { "label": "15% of Armour applies to Elemental Damage, Deflection from 12% of Evasion, 12% faster Energy Shield recharge" }
+          ],
+          "note": "One of the three guides does not list this reward. The guides do not say whether you can change it later."
+        },
+        { "id": "a4-silent", "zone": "Eye of Hinekora", "task": "Pay your respects in the Silent Hall", "reward": "+5% maximum Mana", "gains": { "manaPct": 5 } },
+        {
+          "id": "a4-tawhoa", "zone": "Halls of the Dead", "task": "Finish Tawhoa's trial", "reward": "One tattoo of your choice", "choice": "permanent",
+          "options": [
+            { "label": "+5 Dexterity", "gains": { "dex": 5 } },
+            { "label": "+5% Lightning Resistance", "gains": { "lightning": 5 } }
+          ]
+        },
+        {
+          "id": "a4-tasalio", "zone": "Halls of the Dead", "task": "Finish Tasalio's trial", "reward": "One tattoo of your choice", "choice": "permanent",
+          "options": [
+            { "label": "+5 Intelligence", "gains": { "int": 5 } },
+            { "label": "+5% Cold Resistance", "gains": { "cold": 5 } }
+          ]
+        },
+        {
+          "id": "a4-ngamahu", "zone": "Halls of the Dead", "task": "Finish Ngamahu's trial", "reward": "One tattoo of your choice", "choice": "permanent",
+          "options": [
+            { "label": "+5 Strength", "gains": { "str": 5 } },
+            { "label": "+5% Fire Resistance", "gains": { "fire": 5 } }
+          ]
+        },
+        { "id": "a4-yama", "zone": "Trial of the Ancestors", "task": "Defeat Yama the White, then speak to Hinekora", "reward": "+2 weapon set passive points", "gains": { "weapon": 2 } },
+        {
+          "id": "a4-justice", "zone": "Abandoned Prison", "task": "Visit the Goddess of Justice", "reward": "One flask bonus of your choice", "choice": "swap",
+          "options": [
+            { "label": "30% increased Life Recovery from Flasks" },
+            { "label": "30% increased Mana Recovery from Flasks" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i1",
+      "name": "Interlude: The Curse of Holten",
+      "entries": [
+        { "id": "i1-oswin", "zone": "Wolvenhold", "task": "Kill Oswin, the Dread Warden", "reward": "+2 weapon set passive points", "gains": { "weapon": 2 } }
+      ]
+    },
+    {
+      "id": "i2",
+      "name": "Interlude: The Stolen Barya",
+      "entries": [
+        { "id": "i2-risu", "zone": "Khari Crossing", "task": "Clearing the Way: kill Akthi and Anundr, then talk to Risu", "reward": "+2 weapon set passive points", "gains": { "weapon": 2 } },
+        { "id": "i2-molten", "zone": "Skullmaw Stairway", "task": "Use the Molten One's Gift at the Molten Shrine", "reward": "+5% maximum Life", "gains": { "lifePct": 5 } },
+        {
+          "id": "i2-pillars", "zone": "Qimah", "task": "Use one of the Seven Pillars", "reward": "One bonus of your choice", "choice": "swap",
+          "options": [
+            { "label": "+5 to all Attributes", "gains": { "str": 5, "dex": 5, "int": 5 } },
+            { "label": "+5% to all Elemental Resistances", "gains": { "fire": 5, "cold": 5, "lightning": 5 } },
+            { "label": "3% increased Movement Speed" },
+            { "label": "12% increased Cooldown Recovery Rate" },
+            { "label": "15% increased Global Defences" },
+            { "label": "20% increased Presence Area of Effect" }
+          ],
+          "note": "Avoid the experience option: the guides say it turns the bonuses into penalties."
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "name": "Interlude: Doryani's Contingency",
+      "entries": [
+        { "id": "i3-lythara", "zone": "Kriar Village", "task": "Kill Lythara, the Wayward Spear", "reward": "+40 Spirit", "gains": { "spirit": 40 } },
+        { "id": "i3-madox", "zone": "Kriar Peaks", "task": "Visit Elder Madox", "reward": "One free unique item of your choice", "note": "An item, not a permanent stat." },
+        { "id": "i3-yeti", "zone": "Howling Caves", "task": "Kill the Abominable Yeti", "reward": "+2 weapon set passive points", "gains": { "weapon": 2 } }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "After the interludes",
+      "entries": [
+        { "id": "end-oriath", "zone": "Kingsmarch", "task": "Finish all interludes (Siege of Oriath), then talk to The Hooded One", "reward": "+2 weapon set passive points", "gains": { "weapon": 2 } }
+      ]
+    }
+  ]
+}
